@@ -1,0 +1,14 @@
+# yosys synthesis: logic_op -> sky130_fd_sc_hd (tt corner)
+read_verilog /home/IC_verify/project/logic_op/design/logic_op/logic_op_reg_ctrl.v
+read_verilog /home/IC_verify/project/logic_op/design/logic_op/logic_op.v
+hierarchy -check -top logic_op
+synth -top logic_op -flatten
+dfflibmap -liberty /eda_tools/library/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty /home/IC_verify/project/logic_op/flow/scripts/sky130_tt_noxnor.lib -D 10000
+setundef -zero
+hilomap -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+splitnets
+opt_clean -purge
+stat -liberty /eda_tools/library/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr -noexpr /home/IC_verify/project/logic_op/flow/syn/logic_op_sky130tt.v
+write_json /home/IC_verify/project/logic_op/flow/syn/logic_op.json

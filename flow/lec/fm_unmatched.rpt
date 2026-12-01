@@ -1,0 +1,100 @@
+**************************************************
+Report         : unmatched_points
+
+Reference      : r:/WORK/logic_op
+Implementation : i:/WORK/logic_op
+Version        : X-2025.06
+Date           : Tue Dec  1 03:38:25 2026
+**************************************************
+
+30 Unmatched points (30 reference, 0 implementation):
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[10]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[11]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[12]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[13]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[14]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[15]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[16]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[17]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[18]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[19]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[20]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[21]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[22]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[23]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[24]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[25]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[26]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[27]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[28]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[29]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[2]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[30]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[31]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[3]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[4]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[5]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[6]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[7]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[8]
+
+  Ref  DFF0X      r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[9]
+
+ [BBNet: multiply-driven net
+  BBox:  black-box
+  BBPin: black-box pin
+  Block: hierarchical block
+  BlPin: hierarchical block pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Net:   matchable net
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1

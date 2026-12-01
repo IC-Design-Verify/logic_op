@@ -1,0 +1,1 @@
+lvs {/home/IC_verify/project/logic_op/flow/pv/logic_op_lay.spice logic_op} {/home/IC_verify/project/logic_op/flow/pv/logic_op_flat.spice logic_op} /eda_tools/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl /home/IC_verify/project/logic_op/flow/pv/logic_op_comp.out

@@ -1,0 +1,17 @@
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__a31o_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__a31oi_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__clkbuf_4.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__conb_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__decap_3.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__dfrtp_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__lpflow_inputiso1p_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__lpflow_isobufsrc_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__mux2_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nand2_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nand2b_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nand3_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nand4_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nor2_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nor3_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__nor4_1.gds
+gds read /eda_tools/library/sky130_fd_sc_hd/gds/sky130_fd_sc_hd__o21ai_0.gds

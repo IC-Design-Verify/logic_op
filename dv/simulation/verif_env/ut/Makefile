@@ -1,6 +1,6 @@
 export PROJ_HOME           := $(shell pwd | sed -e 's/^\(.*\)\/dv\>.*/\1/')
-export DESIGNWARE_HOME     := /common/dw_vip
-export DESIGNWARE_VIP_HOME := /common/dw_vip
+export DESIGNWARE_HOME     := /common/dw_vip_2025.03
+export DESIGNWARE_VIP_HOME := /common/vip_2025.03
 export LIGHT_ROOT          := $(shell pwd | sed -e 's/^\(.*ut\>\).*/\1/')
 
 
@@ -12,9 +12,10 @@ so:
 
 comp:
 	vcs -debug_access -full64 -sverilog -kdb \
+		-P ${VERDI_HOME}/share/PLI/VCS/linux64/novas.tab ${VERDI_HOME}/share/PLI/VCS/linux64/pli.a \
 		-l comp.log \
 		-timescale=1ns/1ps \
-		-ntb_opts uvm-1.2 +define+UVM_PACKER_MAX_BYTES=1500000 +define+DEMO_MAKEFILE \
+		-ntb_opts uvm-1.2 +define+UVM_PACKER_MAX_BYTES=1500000 +define+DEMO_MAKEFILE +define+SVT_APB_MAX_DATA_WIDTH=32 \
 		-f ./logic_op/filelist/tb.f -f ./logic_op/filelist/tc.f \
 		-f ./logic_op/filelist/rtl.f \
 		-top logic_op_tb_top -top logic_op_test

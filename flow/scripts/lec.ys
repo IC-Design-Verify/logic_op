@@ -1,0 +1,39 @@
+# yosys formal equivalence: RTL vs post-synthesis netlist
+# chain A: equiv points (with constant-D flop removal on gold side)
+# chain B: bounded sequential SAT on top-level ports
+
+# gate side
+read_liberty -ignore_miss_func /eda_tools/library/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_verilog /home/IC_verify/project/logic_op/flow/syn/logic_op_sky130tt.v
+hierarchy -top logic_op
+prep -top logic_op -flatten
+design -stash gate
+
+# gold side
+read_verilog /home/IC_verify/project/logic_op/design/logic_op/logic_op_reg_ctrl.v
+read_verilog /home/IC_verify/project/logic_op/design/logic_op/logic_op.v
+prep -top logic_op -flatten
+opt_dff
+opt_clean -purge
+design -stash gold
+
+design -copy-from gold -as gold logic_op
+design -copy-from gate -as gate logic_op
+async2sync gold
+async2sync gate
+
+# --- chain A: equiv points ---
+equiv_make gold gate equiv
+prep -top equiv
+equiv_struct
+equiv_simple -seq 5
+equiv_induct -seq 5
+equiv_status
+
+# --- chain B: bounded sequential proof on top ports (30 cycles) ---
+design -copy-from gold -as gold logic_op
+design -copy-from gate -as gate logic_op
+miter -equiv -flatten -make_assert -make_outputs gold gate miter
+hierarchy -top miter
+async2sync
+sat -seq 30 -prove trigger 0 -verify -set-init-zero miter

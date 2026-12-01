@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : logic_op
+Version: X-2025.06
+Date   : Mon Nov 30 07:41:55 2026
+****************************************
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp12t40p140tt0p9v25c (File: /eda_tools/pdk/tsmc28hpcplus/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn28hpcplusbwp12t40p140_180a/tcbn28hpcplusbwp12t40p140tt0p9v25c.db)
+
+Number of ports:                          118
+Number of nets:                           102
+Number of cells:                           52
+Number of combinational cells:             42
+Number of sequential cells:                10
+Number of macros/black boxes:               0
+Number of buf/inv:                          1
+Number of references:                      14
+
+Combinational area:                 32.088000
+Buf/Inv area:                        0.336000
+Noncombinational area:              30.239999
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    62.327999
+Total area:                 undefined
+1

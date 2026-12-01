@@ -1,0 +1,149 @@
+* SPICE3 file created from logic_op.ext - technology: sky130A
+
+.subckt logic_op clk in1[0] in1[1] in1[2] in1[3] in2[0] in2[1] B1 in2[3] in_en out[0]
++ out[1] out[2] A1 out_en paddr[0] paddr[10] paddr[11] paddr[12] paddr[13] paddr[14]
++ paddr[15] paddr[16] paddr[17] paddr[18] paddr[19] paddr[1] paddr[20] paddr[21] paddr[22]
++ paddr[23] paddr[24] paddr[25] paddr[26] paddr[27] paddr[28] paddr[29] paddr[2] paddr[30]
++ paddr[31] paddr[3] paddr[4] paddr[5] paddr[6] paddr[7] paddr[8] paddr[9] pclk penable
++ prdata[0] prdata[10] prdata[11] prdata[12] prdata[13] prdata[14] prdata[15] prdata[16]
++ prdata[17] prdata[18] prdata[19] prdata[1] prdata[20] prdata[21] prdata[22] prdata[23]
++ prdata[24] prdata[25] prdata[26] prdata[27] prdata[28] prdata[29] prdata[2] prdata[30]
++ prdata[31] prdata[3] prdata[4] prdata[5] prdata[6] prdata[7] prdata[8] prdata[9]
++ pready presetn psel pwdata[0] pwdata[10] pwdata[11] pwdata[12] pwdata[13] pwdata[14]
++ pwdata[15] pwdata[16] pwdata[17] pwdata[18] pwdata[19] pwdata[1] pwdata[20] pwdata[21]
++ pwdata[22] pwdata[23] pwdata[24] pwdata[25] pwdata[26] pwdata[27] pwdata[28] pwdata[29]
++ pwdata[2] pwdata[30] pwdata[31] pwdata[3] pwdata[4] pwdata[5] pwdata[6] pwdata[7]
++ pwdata[8] pwdata[9] pwrite rst_n
+X0 B1 A1 B1 VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0768 pd=0.88 as=0.1696 ps=1.81 w=0.64 l=0.15
+X1 B1 A1 B1 VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.1113 ps=1.37 w=0.42 l=0.15
+X2 B1 B1 B1 VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0896 pd=0.92 as=0.0768 ps=0.88 w=0.64 l=0.15
+X3 B1 B1 B1 VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X4 B1 B1 B1 VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1824 pd=1.85 as=0.0896 ps=0.92 w=0.64 l=0.15
+X5 B1 B1 B1 VNB sky130_fd_pr__nfet_01v8 ad=0.1113 pd=1.37 as=0.0588 ps=0.7 w=0.42 l=0.15
+C0 _131_/VGND paddr[9] 3.892453f
+C1 _089_/B _089_/A 2.645784f
+C2 _131_/VPWR _131_/VGND 9.308949f
+C3 _131_/VGND presetn 2.786849f
+C4 _131_/VGND rst_n 5.52025f
+C5 _131_/VPWR _089_/B 2.96639f
+X_114_ prdata[14] _114_/HI _127_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_062_ _062_/Y _062_/B _062_/A _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_131_ prdata[31] _131_/HI _131_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_130_ prdata[30] _130_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_113_ prdata[13] _113_/HI _113_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_061_ _062_/B in1[2] in2[2] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_112_ prdata[12] _112_/HI _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_060_ in1[2] _062_/A in2[2] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_inputiso1p_1
+X_111_ prdata[11] _111_/HI _120_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_110_ prdata[10] _110_/HI _127_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+Xclkbuf_1_0__f_pclk _100_/CLK clkbuf_0_pclk/X _131_/VGND _131_/VPWR _131_/VPB VNB
++ sky130_fd_sc_hd__clkbuf_4
+X_099_ _099_/Q presetn _099_/D _100_/CLK _131_/VGND _131_/VPWR _100_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_098_ prdata[1] presetn _098_/D _101_/CLK _131_/VGND _131_/VPWR _120_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_097_ prdata[0] presetn _097_/D _101_/CLK _131_/VGND _131_/VPWR _112_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+Xclkbuf_0_clk clkbuf_0_clk/X clk _131_/VGND _131_/VPWR _096_/VPB VNB sky130_fd_sc_hd__clkbuf_4
+X_079_ paddr[30] paddr[29] _082_/B paddr[24] paddr[27] _079_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_096_ out_en rst_n in_en _096_/CLK _131_/VGND _131_/VPWR _096_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_filler_dummy_ B1 B1 VPB VNB sky130_fd_sc_hd__decap_3
+X_078_ paddr[23] paddr[20] _082_/A paddr[17] paddr[18] _078_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_095_ out[3] rst_n _095_/D _095_/CLK _131_/VGND _131_/VPWR _096_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_077_ _077_/C _077_/B _089_/A _077_/D _077_/A _082_/VPB VNB _131_/VPWR _131_/VGND
++ sky130_fd_sc_hd__nand4_1
+X_094_ out[2] rst_n _094_/D _096_/CLK _131_/VGND _131_/VPWR _096_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_129_ prdata[29] _129_/HI _129_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_128_ prdata[28] _128_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_076_ paddr[14] paddr[13] _077_/D paddr[8] paddr[11] _093_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_093_ out[1] rst_n _093_/D _096_/CLK _131_/VGND _131_/VPWR _093_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_059_ _131_/VGND _131_/VPWR _093_/D _059_/B1 _056_/Y _051_/Y _057_/Y _092_/VPB VNB
++ sky130_fd_sc_hd__a31oi_1
+X_075_ paddr[7] paddr[4] _077_/C paddr[1] paddr[2] _080_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_127_ prdata[27] _127_/HI _127_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_092_ out[0] rst_n _092_/D _095_/CLK _131_/VGND _131_/VPWR _092_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_109_ prdata[9] _109_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_074_ paddr[31] paddr[28] _077_/B paddr[25] paddr[26] _079_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_091_ _131_/VGND _131_/VPWR _091_/S pwdata[1] _100_/Q _100_/D _091_/VPB VNB sky130_fd_sc_hd__mux2_1
+X_090_ _131_/VGND _131_/VPWR _091_/S pwdata[0] _099_/Q _099_/D _100_/VPB VNB sky130_fd_sc_hd__mux2_1
+X_057_ _057_/Y _100_/Q in1[1] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2b_1
+X_126_ prdata[26] _126_/HI _131_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_108_ prdata[8] _108_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_073_ paddr[22] paddr[21] _077_/A paddr[16] paddr[19] _078_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_072_ _101_/D _072_/X pwrite _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_isobufsrc_1
+X_125_ prdata[25] _125_/HI _129_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_056_ _056_/Y _056_/B _056_/A _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_124_ prdata[24] _124_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_107_ prdata[7] _107_/HI _129_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_071_ _131_/VGND _131_/VPWR _095_/D _071_/B1 _068_/Y _051_/Y _069_/Y _071_/VPB VNB
++ sky130_fd_sc_hd__a31oi_1
+X_055_ _056_/B in1[1] in2[1] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_122_ prdata[22] _122_/HI _127_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_054_ in1[1] _056_/A in2[1] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_inputiso1p_1
+X_053_ _131_/VGND _131_/VPWR _092_/D _053_/B1 _050_/Y _049_/Y _051_/Y _069_/VPB VNB
++ sky130_fd_sc_hd__a31oi_1
+X_123_ prdata[23] _123_/HI _123_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_106_ prdata[6] _106_/HI _131_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_105_ prdata[5] _105_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_104_ prdata[4] _104_/HI _130_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_121_ prdata[21] _121_/HI _129_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+Xclkbuf_1_0__f_clk _095_/CLK clkbuf_0_clk/X _131_/VGND _131_/VPWR _069_/VPB VNB sky130_fd_sc_hd__clkbuf_4
+X_120_ prdata[20] _120_/HI _120_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_103_ prdata[3] _103_/HI _129_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_051_ _051_/Y _099_/Q _100_/Q _071_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2b_1
+X_102_ prdata[2] _102_/HI _120_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_050_ _050_/Y _100_/Q in2[0] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2b_1
+X_101_ pready presetn _101_/D _101_/CLK _131_/VGND _131_/VPWR _120_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+Xclkbuf_0_pclk clkbuf_0_pclk/X pclk _131_/VGND _131_/VPWR _112_/VPB VNB sky130_fd_sc_hd__clkbuf_4
+X_100_ _100_/Q presetn _100_/D _100_/CLK _131_/VGND _131_/VPWR _100_/VPB VNB sky130_fd_sc_hd__dfrtp_1
+X_089_ _089_/C _091_/S _089_/A _089_/B _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nor3_1
+Xclkbuf_1_1__f_clk _096_/CLK clkbuf_0_clk/X _131_/VGND _131_/VPWR clkbuf_1_1__f_clk/VPB
++ VNB sky130_fd_sc_hd__clkbuf_4
+X_088_ _089_/C psel pwrite penable _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand3_1
+X_086_ prdata[1] _086_/X _072_/X _120_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_isobufsrc_1
+X_087_ _072_/X _086_/X _100_/Q _083_/Y _098_/D _112_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__a31o_1
+X_085_ _072_/X _084_/X _099_/Q _083_/Y _097_/D _112_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__a31o_1
+X_069_ _069_/Y _100_/Q in1[3] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2b_1
+X_084_ prdata[0] _084_/X _072_/X _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_isobufsrc_1
+X_068_ _068_/Y _068_/B _068_/A _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_067_ _068_/B in1[3] in2[3] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_119_ prdata[19] _119_/HI _119_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+Xclkbuf_1_1__f_pclk _101_/CLK clkbuf_0_pclk/X _131_/VGND _131_/VPWR _120_/VPB VNB
++ sky130_fd_sc_hd__clkbuf_4
+X_083_ _089_/B _083_/Y _089_/A _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nor2_1
+X_066_ in1[3] _068_/A in2[3] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_inputiso1p_1
+X_118_ prdata[18] _118_/HI _131_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_049_ _049_/Y _049_/B _049_/A _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_117_ prdata[17] _117_/HI _119_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_082_ _082_/C _082_/B _089_/B _082_/D _082_/A _082_/VPB VNB _131_/VPWR _131_/VGND
++ sky130_fd_sc_hd__nand4_1
+X_065_ _131_/VGND _131_/VPWR _094_/D _065_/B1 _062_/Y _051_/Y _063_/Y _071_/VPB VNB
++ sky130_fd_sc_hd__a31oi_1
+X_048_ _049_/B in1[0] in2[0] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2_1
+X_116_ prdata[16] _116_/HI _119_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+X_081_ paddr[15] paddr[12] _082_/D paddr[9] paddr[10] _093_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_047_ in1[0] _049_/A in2[0] _069_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_inputiso1p_1
+X_080_ paddr[6] paddr[5] _082_/C paddr[0] paddr[3] _080_/VPB VNB _131_/VGND _131_/VPWR
++ sky130_fd_sc_hd__nor4_1
+X_046_ psel _101_/D penable _112_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__lpflow_isobufsrc_1
+X_063_ _063_/Y _100_/Q in1[2] _071_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__nand2b_1
+X_115_ prdata[15] _115_/HI _123_/VPB VNB _131_/VGND _131_/VPWR sky130_fd_sc_hd__conb_1
+C6 paddr[9] VNB 2.412353f
+C7 _069_/VPB VNB 6.141756f
+C8 _100_/VPB VNB 4.050736f
+C9 _120_/VPB VNB 5.165056f
+C10 _131_/VGND VNB 37.201744f
+C11 _131_/VPWR VNB 24.173443f
+C12 _092_/VPB VNB 2.28809f
+C13 paddr[8] VNB 4.383229f
+C14 _093_/VPB VNB 2.619122f
+C15 _096_/VPB VNB 5.549802f
+C16 _112_/VPB VNB 5.850473f
+C17 presetn VNB 2.118585f
+.ends

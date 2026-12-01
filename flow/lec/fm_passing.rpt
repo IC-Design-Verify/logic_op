@@ -1,0 +1,180 @@
+**************************************************
+Report         : passing_points
+
+Reference      : r:/WORK/logic_op
+Implementation : i:/WORK/logic_op
+Version        : X-2025.06
+Date           : Tue Dec  1 03:38:25 2026
+**************************************************
+
+48 Passing compare points:
+
+  Ref  DFF        r:/WORK/logic_op/out_en_reg
+  Impl DFF        i:/WORK/logic_op/out_en_reg
+
+  Ref  DFF        r:/WORK/logic_op/out_reg[0]
+  Impl DFF        i:/WORK/logic_op/out_reg[0]
+
+  Ref  DFF        r:/WORK/logic_op/out_reg[1]
+  Impl DFF        i:/WORK/logic_op/out_reg[1]
+
+  Ref  DFF        r:/WORK/logic_op/out_reg[2]
+  Impl DFF        i:/WORK/logic_op/out_reg[2]
+
+  Ref  DFF        r:/WORK/logic_op/out_reg[3]
+  Impl DFF        i:/WORK/logic_op/out_reg[3]
+
+  Ref  DFF        r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[0]
+  Impl DFF        i:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[0]
+
+  Ref  DFF        r:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[1]
+  Impl DFF        i:/WORK/logic_op/u_logic_op_reg_ctrl/o_datao_reg[1]
+
+  Ref  DFF        r:/WORK/logic_op/u_logic_op_reg_ctrl/o_pready_reg
+  Impl DFF        i:/WORK/logic_op/u_logic_op_reg_ctrl/o_pready_reg
+
+  Ref  DFF        r:/WORK/logic_op/u_logic_op_reg_ctrl/o_reg_logic_sel_reg[0]
+  Impl DFF        i:/WORK/logic_op/u_logic_op_reg_ctrl/o_reg_logic_sel_reg[0]
+
+  Ref  DFF        r:/WORK/logic_op/u_logic_op_reg_ctrl/o_reg_logic_sel_reg[1]
+  Impl DFF        i:/WORK/logic_op/u_logic_op_reg_ctrl/o_reg_logic_sel_reg[1]
+
+  Ref  Port       r:/WORK/logic_op/out[0]
+  Impl Port       i:/WORK/logic_op/out[0]
+
+  Ref  Port       r:/WORK/logic_op/out[1]
+  Impl Port       i:/WORK/logic_op/out[1]
+
+  Ref  Port       r:/WORK/logic_op/out[2]
+  Impl Port       i:/WORK/logic_op/out[2]
+
+  Ref  Port       r:/WORK/logic_op/out[3]
+  Impl Port       i:/WORK/logic_op/out[3]
+
+  Ref  Port       r:/WORK/logic_op/out_en
+  Impl Port       i:/WORK/logic_op/out_en
+
+  Ref  Port       r:/WORK/logic_op/prdata[0]
+  Impl Port       i:/WORK/logic_op/prdata[0]
+
+  Ref  Port       r:/WORK/logic_op/prdata[10]
+  Impl Port       i:/WORK/logic_op/prdata[10]
+
+  Ref  Port       r:/WORK/logic_op/prdata[11]
+  Impl Port       i:/WORK/logic_op/prdata[11]
+
+  Ref  Port       r:/WORK/logic_op/prdata[12]
+  Impl Port       i:/WORK/logic_op/prdata[12]
+
+  Ref  Port       r:/WORK/logic_op/prdata[13]
+  Impl Port       i:/WORK/logic_op/prdata[13]
+
+  Ref  Port       r:/WORK/logic_op/prdata[14]
+  Impl Port       i:/WORK/logic_op/prdata[14]
+
+  Ref  Port       r:/WORK/logic_op/prdata[15]
+  Impl Port       i:/WORK/logic_op/prdata[15]
+
+  Ref  Port       r:/WORK/logic_op/prdata[16]
+  Impl Port       i:/WORK/logic_op/prdata[16]
+
+  Ref  Port       r:/WORK/logic_op/prdata[17]
+  Impl Port       i:/WORK/logic_op/prdata[17]
+
+  Ref  Port       r:/WORK/logic_op/prdata[18]
+  Impl Port       i:/WORK/logic_op/prdata[18]
+
+  Ref  Port       r:/WORK/logic_op/prdata[19]
+  Impl Port       i:/WORK/logic_op/prdata[19]
+
+  Ref  Port       r:/WORK/logic_op/prdata[1]
+  Impl Port       i:/WORK/logic_op/prdata[1]
+
+  Ref  Port       r:/WORK/logic_op/prdata[20]
+  Impl Port       i:/WORK/logic_op/prdata[20]
+
+  Ref  Port       r:/WORK/logic_op/prdata[21]
+  Impl Port       i:/WORK/logic_op/prdata[21]
+
+  Ref  Port       r:/WORK/logic_op/prdata[22]
+  Impl Port       i:/WORK/logic_op/prdata[22]
+
+  Ref  Port       r:/WORK/logic_op/prdata[23]
+  Impl Port       i:/WORK/logic_op/prdata[23]
+
+  Ref  Port       r:/WORK/logic_op/prdata[24]
+  Impl Port       i:/WORK/logic_op/prdata[24]
+
+  Ref  Port       r:/WORK/logic_op/prdata[25]
+  Impl Port       i:/WORK/logic_op/prdata[25]
+
+  Ref  Port       r:/WORK/logic_op/prdata[26]
+  Impl Port       i:/WORK/logic_op/prdata[26]
+
+  Ref  Port       r:/WORK/logic_op/prdata[27]
+  Impl Port       i:/WORK/logic_op/prdata[27]
+
+  Ref  Port       r:/WORK/logic_op/prdata[28]
+  Impl Port       i:/WORK/logic_op/prdata[28]
+
+  Ref  Port       r:/WORK/logic_op/prdata[29]
+  Impl Port       i:/WORK/logic_op/prdata[29]
+
+  Ref  Port       r:/WORK/logic_op/prdata[2]
+  Impl Port       i:/WORK/logic_op/prdata[2]
+
+  Ref  Port       r:/WORK/logic_op/prdata[30]
+  Impl Port       i:/WORK/logic_op/prdata[30]
+
+  Ref  Port       r:/WORK/logic_op/prdata[31]
+  Impl Port       i:/WORK/logic_op/prdata[31]
+
+  Ref  Port       r:/WORK/logic_op/prdata[3]
+  Impl Port       i:/WORK/logic_op/prdata[3]
+
+  Ref  Port       r:/WORK/logic_op/prdata[4]
+  Impl Port       i:/WORK/logic_op/prdata[4]
+
+  Ref  Port       r:/WORK/logic_op/prdata[5]
+  Impl Port       i:/WORK/logic_op/prdata[5]
+
+  Ref  Port       r:/WORK/logic_op/prdata[6]
+  Impl Port       i:/WORK/logic_op/prdata[6]
+
+  Ref  Port       r:/WORK/logic_op/prdata[7]
+  Impl Port       i:/WORK/logic_op/prdata[7]
+
+  Ref  Port       r:/WORK/logic_op/prdata[8]
+  Impl Port       i:/WORK/logic_op/prdata[8]
+
+  Ref  Port       r:/WORK/logic_op/prdata[9]
+  Impl Port       i:/WORK/logic_op/prdata[9]
+
+  Ref  Port       r:/WORK/logic_op/pready
+  Impl Port       i:/WORK/logic_op/pready
+
+ [BBNet: multiply-driven net
+  BBPin: black-box pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1
