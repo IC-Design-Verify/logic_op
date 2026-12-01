@@ -12,7 +12,7 @@ RTL 共 125 行（logic_op.v + logic_op_reg_ctrl.v），DV 为 UVM + SVT APB VIP
 | # | 阶段 | 工具 | 结果 |
 |---|------|------|------|
 | 1 | 仿真验证 | VCS + UVM + SVT APB VIP | ✅ 功能通过（scoreboard CHECK_PASS），有 fsdb 波形；遗留 13 条 psel X 态协议噪音 |
-| 2 | 静态检查 | SpyGlass (vc_static) | ⛔ 环境阻断：VC Static server 进程在容器 glibc 下崩溃（core dump，LD_PRELOAD 无效） |
+| 2 | 静态检查 | SpyGlass (vc_static) | ⛔ 环境阻断：VC Static server 进程崩溃（core dump，LD_PRELOAD 无效） |
 | 3 | 综合 | yosys 0.38 + sky130_fd_sc_hd (tt) | ✅ 49 单元（10 DFF），abc 门集限制避开 dlclkp/异常 cell |
 | 4 | 形式等价 | yosys equiv + miter/SAT | ✅ 有界时序等价（30 周期）SUCCESS；6 个内部归纳点未收敛（已记录） |
 | 5 | 布局布线 | OpenROAD 2.0_9990 (2023 版) | ✅ floorplan/PDN/布局/CTS/布线/OpenRCX 提取全部完成，SPEF 74KB |
@@ -56,4 +56,4 @@ RTL 共 125 行（logic_op.v + logic_op_reg_ctrl.v），DV 为 UVM + SVT APB VIP
 - LVS 最终收敛：需补齐 o21ai_0（4 实例）版图 —— 升级 magic 或换 OpenLane 全流程可解；
 - psel X 态协议错误：SVT VIP 侧配置问题（scoreboard 已判功能正确）；
 - yosys 无界归纳的 6 个内部等价点（有界证明已覆盖）；
-- SpyGlass lint/CDC：等容器 glibc/libudev 修复后重试。
+- SpyGlass lint/CDC：等容器 udev/内核环境修复后重试。

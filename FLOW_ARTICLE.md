@@ -350,7 +350,8 @@ flowchart LR
 
 NDA 精简包**不含物理实现所需的 LEF 视图**（仅 Milkyway frame-only 与占位库），
 且 ICC2 在本容器存在运行时问题（对任何 tlef 均报 `LIB-007`，包括 20 行规范最小
-LEF——文件 I/O 与 verilog 读取均正常，属容器 glibc 层解析器缺陷）。
+LEF——文件 I/O 与 verilog 读取均正常，解析器层损坏（与宿主 el7 内核上容器化运行
+  Rocky 9.9、以及 libudev 预加载的交互有关，待宿主侧验证））。
 因此 tsmc28 路线的物理环节由 sky130 路线承担——这也是"双路线互补"的由来。
 
 ---
@@ -429,12 +430,13 @@ gantt
 ### 8.2 遗留事项（按优先级）
 
 1. **LVS 收敛**：综合过滤 `o21ai` 系列后重跑 PR/PV 即可（根因已验证）；
-2. **ICC2 / Library Compiler 容器级阻断**：容器自编译 glibc 2.34 与商业工具
-   重型解析器（LEF tech / liberty 全量读入）不兼容。根治方向：换基础镜像或升级容器 glibc；
-   临时方向：以 OpenROAD/OpenSTA/Formality 组合覆盖其职能；
+2. **ICC2 / Library Compiler 容器级阻断**：glibc 为 Rocky 9.9 原生 2.34（版本满足要求），
+   但容器跑在 el7 (3.10) 宿主内核上且无 udev daemon——商业工具重型组件
+   （LEF tech / liberty 全量读入）在此环境不可靠。根治方向：el9 内核宿主运行、
+   或容器内补齐 udev 运行时；临时方向：以 OpenROAD/OpenSTA/Formality 组合覆盖其职能；
 3. **psel X 态噪音**：SVT VIP 配置层问题，scoreboard 已判功能正确；
 4. **无界归纳 6 个内部点**：有界证明已覆盖，追求完美可换 abc 不动常数位；
-5. **SpyGlass lint/CDC**：同属容器 glibc 根因，根治后重试。
+5. **SpyGlass lint/CDC**：同属容器化环境根因（宿主内核 + udev 缺失），根治后重试。
 
 ---
 
@@ -449,7 +451,8 @@ gantt
 4. **一套环境吃两条工艺线**：UVM 环境从 RTL 仿真"平移"到门级仿真只花了换一个 filelist
    的功夫——综合后立即用同一套激励回归网表，是等价性的最直观佐证（与 LEC 互为印证）。
 5. **工具启动成功 ≠ 工具可用**：ICC2/LC 在本容器上 shell 能启动、verilog 能读，
-   但重型解析器（LEF tech / liberty）一碰就翻车——这是容器自编译 glibc 的底层缺陷。
+   但重型解析器（LEF tech / liberty）一碰就翻车——Rocky 9.9 用户空间跑在 el7 (3.10)
+   宿主内核 + 无 udev daemon 的容器里，是这套环境的独特配置。
    区分"启动问题"与"解析器问题"的方法：先测轻量 I/O（读 verilog、建空 workspace），
    再测重型解析，二分定位。
 
